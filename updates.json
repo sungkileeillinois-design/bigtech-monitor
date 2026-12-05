@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 04:46 UTC",
+  "updated": "2026-12-05 04:28 UTC",
   "source": "Yahoo Finance via yfinance (unofficial, subject to gaps and changes)",
   "rows": [
     {
@@ -21,6 +21,16 @@
       "meta": 628.96,
       "spx": 7297.4902,
       "ixic": 24129.5
+    },
+    {
+      "date": "2026-12-04",
+      "aapl": 345.87,
+      "nvda": 138.81,
+      "googl": 285.39,
+      "tsla": 410.65,
+      "meta": 625.7,
+      "spx": 7297.0698,
+      "ixic": 24186.7793
     }
   ],
   "monthly_first": [
@@ -373,6 +383,16 @@
       "meta": 606.73,
       "spx": 7541.3999,
       "ixic": 25164.3105
+    },
+    {
+      "date": "2026-12-01",
+      "aapl": 351.19,
+      "nvda": 156.67,
+      "googl": 299.98,
+      "tsla": 424.46,
+      "meta": 647.97,
+      "spx": 7404.2002,
+      "ixic": 24800.0508
     }
   ]
 }
