@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 12:22 UTC",
+  "updated": "2026-12-19 02:19 UTC",
   "source": "Yahoo Finance via yfinance (unofficial, subject to gaps and changes)",
   "rows": [
     {
@@ -41,6 +41,16 @@
       "meta": 687.34,
       "spx": 7066.1699,
       "ixic": 23587.9609
+    },
+    {
+      "date": "2026-12-17",
+      "aapl": 328.73,
+      "nvda": 137.77,
+      "googl": 279.92,
+      "tsla": 376.03,
+      "meta": 703.8,
+      "spx": 7196.6001,
+      "ixic": 24420.1797
     }
   ],
   "monthly_first": [
